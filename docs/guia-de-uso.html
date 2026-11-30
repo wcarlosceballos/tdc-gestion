@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>guia-de-uso</title>
+  <style>
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+    /* CSS for syntax highlighting */
+    pre > code.sourceCode { white-space: pre; position: relative; }
+    pre > code.sourceCode > span { line-height: 1.25; }
+    pre > code.sourceCode > span:empty { height: 1.2em; }
+    .sourceCode { overflow: visible; }
+    code.sourceCode > span { color: inherit; text-decoration: inherit; }
+    div.sourceCode { margin: 1em 0; }
+    pre.sourceCode { margin: 0; }
+    @media screen {
+    div.sourceCode { overflow: auto; }
+    }
+    @media print {
+    pre > code.sourceCode { white-space: pre-wrap; }
+    pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+    }
+    pre.numberSource code
+      { counter-reset: source-line 0; }
+    pre.numberSource code > span
+      { position: relative; left: -4em; counter-increment: source-line; }
+    pre.numberSource code > span > a:first-child::before
+      { content: counter(source-line);
+        position: relative; left: -1em; text-align: right; vertical-align: baseline;
+        border: none; display: inline-block;
+        -webkit-touch-callout: none; -webkit-user-select: none;
+        -khtml-user-select: none; -moz-user-select: none;
+        -ms-user-select: none; user-select: none;
+        padding: 0 4px; width: 4em;
+        color: #aaaaaa;
+      }
+    pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+    div.sourceCode
+      {   }
+    @media screen {
+    pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+    }
+    code span.al { color: #ff0000; font-weight: bold; } /* Alert */
+    code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } /* Annotation */
+    code span.at { color: #7d9029; } /* Attribute */
+    code span.bn { color: #40a070; } /* BaseN */
+    code span.bu { color: #008000; } /* BuiltIn */
+    code span.cf { color: #007020; font-weight: bold; } /* ControlFlow */
+    code span.ch { color: #4070a0; } /* Char */
+    code span.cn { color: #880000; } /* Constant */
+    code span.co { color: #60a0b0; font-style: italic; } /* Comment */
+    code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } /* CommentVar */
+    code span.do { color: #ba2121; font-style: italic; } /* Documentation */
+    code span.dt { color: #902000; } /* DataType */
+    code span.dv { color: #40a070; } /* DecVal */
+    code span.er { color: #ff0000; font-weight: bold; } /* Error */
+    code span.ex { } /* Extension */
+    code span.fl { color: #40a070; } /* Float */
+    code span.fu { color: #06287e; } /* Function */
+    code span.im { color: #008000; font-weight: bold; } /* Import */
+    code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } /* Information */
+    code span.kw { color: #007020; font-weight: bold; } /* Keyword */
+    code span.op { color: #666666; } /* Operator */
+    code span.ot { color: #007020; } /* Other */
+    code span.pp { color: #bc7a00; } /* Preprocessor */
+    code span.sc { color: #4070a0; } /* SpecialChar */
+    code span.ss { color: #bb6688; } /* SpecialString */
+    code span.st { color: #4070a0; } /* String */
+    code span.va { color: #19177c; } /* Variable */
+    code span.vs { color: #4070a0; } /* VerbatimString */
+    code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warning */
+  </style>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/github-markdown-css@5/github-markdown.min.css" />
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">TDC Gestión - Guía de Uso</h1>
+<p class="author">Tienda Digital Colombia</p>
+</header>
+<h1 id="tdc-gestión-guía-de-uso-del-prototipo">TDC GESTIÓN — Guía de uso
+del prototipo</h1>
+<p><strong>Proyecto:</strong> Tienda Digital Colombia — TDC
+Gestión<br />
+<strong>Curso:</strong> ADSO — Entrega académica de prototipo web<br />
+<strong>Versión:</strong> 1.0 (prototipo de demostración)<br />
+<strong>Fecha:</strong> Noviembre 2026</p>
+<hr />
+<h2 id="qué-es-tdc-gestión">1. ¿Qué es TDC Gestión?</h2>
+<p>TDC Gestión es una aplicación web de demostración para gestionar el
+flujo de servicios técnicos de un pequeño negocio (Tienda Digital
+Colombia, con atención en Lorica, Córdoba).</p>
+<p>Permite registrar el recorrido completo de un servicio:</p>
+<ol type="1">
+<li><strong>Cliente</strong> → se crea la ficha de contacto.</li>
+<li><strong>Propuesta económica</strong> → se prepara con conceptos,
+cantidades y precios; el total se calcula automáticamente.</li>
+<li><strong>Visto bueno</strong> → al aprobar la propuesta se genera
+automáticamente una <strong>Orden de servicio</strong>.</li>
+<li><strong>Orden de servicio</strong> → se registra diagnóstico,
+trabajo realizado y cambios de estado.</li>
+<li><strong>Cuenta de cobro</strong> → al terminar la orden, se emite un
+documento imprimible (PDF desde el navegador).</li>
+</ol>
+<blockquote>
+<p><strong>Importante:</strong> Este es un <strong>prototipo
+académico</strong>. Los datos se guardan solo en el navegador
+(<code>localStorage</code>) de la computadora donde se usa. No hay
+backend, no hay base de datos en la nube, no hay autenticación y
+<strong>no es factura electrónica válida ante la DIAN</strong>.</p>
+</blockquote>
+<hr />
+<h2 id="requisitos-previos">2. Requisitos previos</h2>
+<p>Para ejecutar el aplicativo en tu computadora necesitas:</p>
+<ul>
+<li>Un navegador web moderno (Chrome, Firefox, Edge, Safari).</li>
+<li>Python 3 instalado (solo para levantar un servidor local
+sencillo).</li>
+</ul>
+<p>No necesitas instalar Node.js, npm, ni ningún framework.</p>
+<hr />
+<h2 id="cómo-ejecutar-el-aplicativo-localmente">3. Cómo ejecutar el
+aplicativo localmente</h2>
+<p>Abre una terminal en la carpeta donde clonaste el proyecto
+(<code>tdc-gestion/</code>).</p>
+<h3 id="página-comercial-sitio-público">3.1 Página comercial (sitio
+público)</h3>
+<p>Desde la carpeta raíz del proyecto:</p>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="bu">cd</span> /home/usuario/tdc-gestion</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> <span class="at">-m</span> http.server 8000 <span class="at">--bind</span> 127.0.0.1</span></code></pre></div>
+<p>Luego abre tu navegador y visita:</p>
+<pre><code>http://localhost:8000</code></pre>
+<p>Ahí verás la página de presentación de Tienda Digital Colombia con
+sus servicios, información de contacto y el enlace <strong>“Panel
+demo”</strong>.</p>
+<h3 id="panel-de-gestión-aplicativo-privado">3.2 Panel de gestión
+(aplicativo privado)</h3>
+<p>Desde la subcarpeta <code>gestion/</code>:</p>
+<div class="sourceCode" id="cb3"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="bu">cd</span> /home/usuario/tdc-gestion/gestion</span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> <span class="at">-m</span> http.server 8000 <span class="at">--bind</span> 127.0.0.1</span></code></pre></div>
+<p>Luego abre tu navegador y visita:</p>
+<pre><code>http://localhost:8000/gestion/</code></pre>
+<blockquote>
+<p>Puedes dejar ambas terminales abiertas en ventanas distintas si
+quieres tener la página comercial y el panel abiertos al mismo
+tiempo.</p>
+</blockquote>
+<hr />
+<h2 id="cómo-usar-el-panel-de-gestión-paso-a-paso">4. Cómo usar el panel
+de gestión (paso a paso)</h2>
+<p>El panel tiene una barra lateral con estas secciones:</p>
+<ul>
+<li><strong>Resumen</strong> — métricas rápidas y actividad
+reciente.</li>
+<li><strong>Propuestas</strong> — preparar y gestionar propuestas
+económicas.</li>
+<li><strong>Órdenes de servicio</strong> — seguir el trabajo
+aprobado.</li>
+<li><strong>Cuentas de cobro</strong> — emitir y controlar cobros.</li>
+<li><strong>Clientes</strong> — registrar fichas de contacto.</li>
+</ul>
+<h3 id="paso-a-registrar-un-cliente">Paso A — Registrar un cliente</h3>
+<ol type="1">
+<li>Ve a la sección <strong>Clientes</strong>.</li>
+<li>Haz clic en <strong>+ Registrar cliente</strong>.</li>
+<li>Llena el formulario:
+<ul>
+<li><strong>Nombre o razón social</strong> (obligatorio).</li>
+<li>Teléfono o correo electrónico (al menos uno de los dos es
+obligatorio).</li>
+<li>Organización, dirección (opcionales).</li>
+</ul></li>
+<li>Haz clic en <strong>Guardar cliente</strong>.</li>
+</ol>
+<blockquote>
+<p>El cliente se guarda en este navegador. Si borras los datos del
+navegador o cambias de computadora, la información se pierde.</p>
+</blockquote>
+<h3 id="paso-b-preparar-una-propuesta-económica">Paso B — Preparar una
+propuesta económica</h3>
+<ol type="1">
+<li>Ve a la sección <strong>Propuestas</strong>.</li>
+<li>Haz clic en <strong>+ Nueva propuesta</strong>.</li>
+<li>Selecciona un <strong>cliente</strong> existente (si no hay ninguno,
+regístralo primero).</li>
+<li>Elige el <strong>tipo de servicio</strong> (Mantenimiento,
+Repuestos, Redes, Capacitación, Soluciones web u Otro).</li>
+<li>Escribe el <strong>alcance</strong> o necesidad del cliente.</li>
+<li>Agrega <strong>conceptos económicos</strong>: descripción, cantidad
+y valor unitario. El total se calcula automáticamente.</li>
+<li>Opcional: fecha de vigencia y condiciones de pago.</li>
+<li>Haz clic en <strong>Guardar propuesta</strong>. Queda como
+<strong>borrador</strong>.</li>
+</ol>
+<h3 id="paso-c-registrar-el-visto-bueno-aprobación">Paso C — Registrar
+el visto bueno (aprobación)</h3>
+<ol type="1">
+<li>Abre la propuesta desde la tabla de propuestas (botón
+<strong>Abrir</strong>).</li>
+<li>Si la propuesta está en borrador, puedes:
+<ul>
+<li><strong>Marcar enviada</strong>: cambia el estado a “Enviada”.</li>
+<li><strong>Registrar visto bueno</strong>: cambia a “Aprobada” y crea
+automáticamente una <strong>Orden de servicio</strong> vinculada.</li>
+<li><strong>Rechazada</strong>: cambia a “Rechazada” (no genera
+orden).</li>
+</ul></li>
+</ol>
+<blockquote>
+<p>Una propuesta aprobada genera <strong>una sola orden</strong>. Si
+apruebas dos veces la misma propuesta, no se duplica la orden.</p>
+</blockquote>
+<h3 id="paso-d-seguir-la-orden-de-servicio">Paso D — Seguir la orden de
+servicio</h3>
+<ol type="1">
+<li>Ve a la sección <strong>Órdenes de servicio</strong>.</li>
+<li>Abre la orden generada (aparece automáticamente tras aprobar una
+propuesta).</li>
+<li>En el formulario de la orden puedes registrar:
+<ul>
+<li><strong>Diagnóstico</strong> (qué encontraste al revisar el
+caso).</li>
+<li><strong>Trabajo realizado</strong> (acciones ejecutadas).</li>
+<li><strong>Estado del trabajo</strong>: Pendiente → En proceso → En
+espera (requiere motivo) → Terminado → Entregado / cerrado.</li>
+</ul></li>
+<li>Guarda los cambios. Queda registrado en el
+<strong>historial</strong> de la orden con fecha y estado
+anterior/nuevo.</li>
+</ol>
+<h3 id="paso-e-emitir-una-cuenta-de-cobro">Paso E — Emitir una cuenta de
+cobro</h3>
+<ol type="1">
+<li>Cuando la orden esté en estado <strong>Terminado</strong> o
+<strong>Entregado / cerrado</strong>, aparecerá la opción <strong>+
+Generar cuenta de cobro</strong>.</li>
+<li>Haz clic en ese botón. Se crea automáticamente una <strong>Cuenta de
+cobro</strong> vinculada a la orden.</li>
+<li>Abre la cuenta desde la tabla de <strong>Cuentas de cobro</strong> y
+haz clic en <strong>Imprimir</strong>.</li>
+<li>Se abre una vista previa lista para imprimir o guardar como
+<strong>PDF</strong> desde el navegador.</li>
+</ol>
+<blockquote>
+<p>La cuenta de cobro es un documento de control y presentación
+comercial. <strong>No es factura electrónica</strong> y no acredita
+cumplimiento tributario por sí sola.</p>
+</blockquote>
+<h3 id="botón-rápido-cargar-recorrido-de-ejemplo">Botón rápido: Cargar
+recorrido de ejemplo</h3>
+<p>En el panel de gestión, el botón <strong>“Cargar recorrido de
+ejemplo”</strong> carga datos ficticios (un cliente de demostración con
+propuestas, una orden activa y una cuenta emitida) para que puedas
+probar todo el flujo sin tener que crear nada desde cero.</p>
+<blockquote>
+<p>Solo funciona si el panel está vacío (sin clientes ni propuestas
+previas).</p>
+</blockquote>
+<hr />
+<h2 id="advertencias-importantes-para-la-entrega-académica">5.
+Advertencias importantes para la entrega académica</h2>
+<table>
+<colgroup>
+<col style="width: 29%" />
+<col style="width: 70%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Punto</th>
+<th>Qué debes saber</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Datos locales</strong></td>
+<td>Todo se guarda en <code>localStorage</code> del navegador. No se
+sincroniza entre computadoras ni navegadores.</td>
+</tr>
+<tr class="even">
+<td><strong>Sin respaldo</strong></td>
+<td>Si limpias el navegador o cambias de equipo, pierdes la
+información.</td>
+</tr>
+<tr class="odd">
+<td><strong>No usar datos reales</strong></td>
+<td>Usa solo nombres, teléfonos y direcciones ficticios.</td>
+</tr>
+<tr class="even">
+<td><strong>Sin autenticación</strong></td>
+<td>Cualquiera que abra el panel puede ver y modificar los datos.</td>
+</tr>
+<tr class="odd">
+<td><strong>No es factura DIAN</strong></td>
+<td>La cuenta de cobro no reemplaza una factura electrónica válida ante
+la DIAN.</td>
+</tr>
+<tr class="even">
+<td><strong>Ley 1581 de 2012</strong></td>
+<td>Si operaras con datos reales de clientes, necesitarías aviso de
+privacidad, consentimiento y registro ante la SIC.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="solución-de-problemas-frecuentes">6. Solución de problemas
+frecuentes</h2>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 28%" />
+<col style="width: 42%" />
+<col style="width: 28%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Problema</th>
+<th>Posible causa</th>
+<th>Solución</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>La página no carga</td>
+<td>El servidor no está corriendo</td>
+<td>Ejecuta <code>python3 -m http.server 8000</code> en la carpeta
+correcta</td>
+</tr>
+<tr class="even">
+<td>El botón “Cargar recorrido” no hace nada</td>
+<td>Ya hay datos cargados en el panel</td>
+<td>El recorrido solo carga si el panel está vacío</td>
+</tr>
+<tr class="odd">
+<td>No se imprime la cuenta de cobro</td>
+<td>El navegador bloquea pop-ups o la vista previa</td>
+<td>Usa “Imprimir / Guardar PDF” desde la vista previa del
+documento</td>
+</tr>
+<tr class="even">
+<td>Los cambios no se guardan</td>
+<td>Almacenamiento del navegador lleno o modo privado</td>
+<td>Usa una ventana normal (no incógnita) y libera espacio en el
+navegador</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="estructura-del-proyecto">7. Estructura del proyecto</h2>
+<pre><code>tdc-gestion/
+├── index.html              # Página comercial (sitio público)
+├── js/app.js               # Lógica de la página comercial (WhatsApp)
+├── css/style.css           # Estilos de la página comercial
+├── assets/tdc-mark.svg     # Logo de Tienda Digital Colombia
+├── gestion/
+│   ├── index.html          # Panel de gestión (aplicativo privado)
+│   ├── app.js              # Lógica completa del panel (clientes, propuestas, órdenes, cuentas)
+│   └── app.css             # Estilos del panel de gestión
+├── docs/
+│   ├── analisis-y-diseno.md
+│   ├── estado-del-prototipo.md
+│   ├── plan-sistema-real.md
+│   └── guia-de-uso.md      # ← este archivo
+└── README.md</code></pre>
+<hr />
+<h2 id="créditos-y-referencias">8. Créditos y referencias</h2>
+<ul>
+<li><strong>Negocio:</strong> Tienda Digital Colombia — Lorica,
+Córdoba.</li>
+<li><strong>Referencias funcionales consultadas:</strong> Odoo Field
+Service, Odoo Repair Orders, Jobber Field Service Management
+(referencias de patrón, no certificaciones).</li>
+<li><strong>Programa:</strong> ADSO — entrega académica de prototipo de
+software.</li>
+</ul>
+<hr />
+<p><em>Fin de la guía.</em></p>
+</body>
+</html>
